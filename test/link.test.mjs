@@ -19,7 +19,7 @@ test('parses only complete links with valid qualified short IDs', () => {
       'https://kata.invalid/x%0ay/abc4', 'https://kata.invalid/%FF/abc4',
       'https://kata.invalid/%20/abc4', 'https://kata.invalid/x/%2Fabc4'].map(x => [x, null]),
   ]) assert.equal(parseLink(url(input)), expected, input);
-  assert.equal(parseLink({kind: 'file', url: 'kata://x/abc4'}), null);
+  assert.equal(parseLink({kind: 'file', url: 'kata://x/abc4'}), 'zzz');
 });
 
 function fake(paneList) {
