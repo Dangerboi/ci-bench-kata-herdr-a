@@ -102,3 +102,5 @@ The [guide index](docs/guide/README.md) lists every page:
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Same-tree proof A.
