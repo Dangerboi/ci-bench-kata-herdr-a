@@ -104,3 +104,5 @@ The [guide index](docs/guide/README.md) lists every page:
 MIT. See [LICENSE](LICENSE).
 
 Fast-lane proof c2.
+
+Fast-lane proof nostamp1.
